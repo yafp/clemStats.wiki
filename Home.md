@@ -8,4 +8,6 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined sql
 ![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/current.png)
 
 **installation**
-missing so far
+- copy the folder to your webserver
+- adjust the path to your clementine database in /conf/settings.php
+- have fun
