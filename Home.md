@@ -2,7 +2,7 @@ Welcome to the clemStats wiki!
 
 **functions**
 - access clementine db
-- load/show predefined sqlite query giving some details about your clementine database
+- predefined sqlite queries offering some extra details about your clementine database
 
 
 **current web-ui**
