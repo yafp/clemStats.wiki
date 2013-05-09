@@ -2,7 +2,7 @@ Welcome to the clemStats wiki!
 
 **about**
 
-clemStats is a web-based clementine database analyzer. It let you selected predefined sql queries and shows the result in a full filterable table. I am using it as small helper to keep my library organized. In addition i get some extra-details out of my clementine database which i can't find that easy in clementine itself.
+clemStats is a web-based clementine database analyzer. It offers pre-defined sql-queries and shows the result in a full filterable table. I am using it as small helper to keep my library organized. In addition i get some extra-details out of my clementine database which i can't find that easy in clementine itself.
 
 
 **functions**
