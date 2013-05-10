@@ -1,3 +1,4 @@
+The following queries are currently implemented
 
 ## Tracks
 - Play history
