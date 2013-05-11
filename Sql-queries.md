@@ -1,7 +1,7 @@
 The following queries are currently implemented
 
 ## Tracks
-- Playlist
+- Last played
 - Most played track
 - Most skipped track
 - Best rated track
