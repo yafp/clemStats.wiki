@@ -1,11 +1,13 @@
 The following queries are currently implemented
 
 ## Tracks
-- Play history
+- Playlist
 - Most played track
 - Most skipped track
 - Best rated track
 - Best scored track
+- Tracks per year
+- Tracks per bitrate
 - All tracks (slow)
 
 ## Artists
@@ -17,8 +19,11 @@ The following queries are currently implemented
 
 ## Albums
 - Most played album
+- Most skipped album
+- Album per year
 
 ## Genre
 - Most played genre
-- Artists per Genre
-- Track per Genre
+- Artists per genre
+- Track per genre
+- Available playtime per genre
