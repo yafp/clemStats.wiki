@@ -14,4 +14,6 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined [[s
 - adjust the path to your clementine database in /conf/settings.php
 - have fun
 
-**requirements:** having clementine installed
+**requirements:**
+- having clementine installed
+- accessible clemetine database
