@@ -8,10 +8,12 @@ The following queries are currently implemented
 - Best scored track
 - Tracks per year
 - Tracks per bitrate
+- Tracks per genre
 - All tracks (slow)
 
 ## Artists
 - Artists with most tracks
+- Artist per genre
 - Most played artist
 - Most skipped artist
 - Best rated artist
@@ -21,9 +23,8 @@ The following queries are currently implemented
 - Most played album
 - Most skipped album
 - Album per year
+- Albums per genre
 
 ## Genre
 - Most played genre
-- Artists per genre
-- Track per genre
 - Available playtime per genre
