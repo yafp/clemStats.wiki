@@ -10,8 +10,8 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined [[s
 **installation**
 - download the latest master from github
 - extract the archive
-- copy the files to your webserver directory (on your desktop or where-ever clementine is running on) 
-- adjust the path to your clementine database in /conf/settings.php
+- copy the files to your webserver directory 
+- adjust the path to your local accessible clementine database in /conf/settings.php
 - have fun
 
 **requirements:**
