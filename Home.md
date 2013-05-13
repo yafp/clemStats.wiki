@@ -17,3 +17,6 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined [[s
 **requirements:**
 - having clementine installed
 - accessible clemetine database
+
+**keep in mind**
+you shouldnt access your clementine db using clemStats while clementine is running. If you do so there is a smal risk that you might wreck your database. That never happened as far as i can tell ... but it's still possible. 
