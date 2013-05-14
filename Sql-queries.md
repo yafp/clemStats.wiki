@@ -13,6 +13,7 @@ The following queries are currently implemented
 
 ## Artists
 - Artists with most tracks
+- Artists with most albums
 - Artist per genre
 - Most played artist
 - Most skipped artist
