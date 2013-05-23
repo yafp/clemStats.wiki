@@ -25,7 +25,9 @@ showing the random pick function
 **requirements:**
 - having clementine installed
 - accessible clemetine database
+- browser with js-support
+
 
 **keep in mind**
 
-you shouldnt access your clementine db using clemStats while clementine is running. If you do so there is a small risk that you might wreck your database. clemStats only reads the clementine database, so no changes are written to it at any time. 
+you shouldnt access your clementine db using clemStats while clementine is running. If you do so there is a small risk that you might wreck your database. While this never happend for me it could still happen even if clemStats only reads the clementine database but does no changes to it at any time. 
