@@ -4,8 +4,15 @@ Welcome to the clemStats wiki!
 
 clemStats is a web-based clementine database analyzer. It offers pre-defined [[sql-queries]] and shows the result in a full filterable table. I am using it as small helper to keep my library organized. It helps getting some extra-details out of your clementine database.
 
-**current web-ui**
-![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_pic.png)
+
+**screenshots**
+
+showing a query
+![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_q.png)
+
+showing the random pick function
+![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_r.png)
+
 
 **installation**
 - download the latest master from github
@@ -13,6 +20,7 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined [[s
 - copy the files to your webserver directory 
 - adjust the path to your local accessible clementine database in /conf/settings.php
 - have fun
+
 
 **requirements:**
 - having clementine installed
