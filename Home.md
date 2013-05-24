@@ -31,3 +31,8 @@ showing the random pick function
 **keep in mind**
 
 you shouldnt access your clementine db using clemStats while clementine is running. If you do so there is a small risk that you might wreck your database. While this never happend for me it could still happen even if clemStats only reads the clementine database but does no changes to it at any time. 
+
+
+**feedback**
+
+is welcome. Looking forward for additional query-ideas or any other submit.
