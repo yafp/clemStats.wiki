@@ -29,7 +29,7 @@ DBUS controls shown on both screenshots needs two ugly hacks.
 - accessible clemetine database
 - browser with js-support
 
-and for dbus hackery ..it's getting ugly here.
+and optional for dbus hackery ..it's getting ugly here.
 - pecl dbus extension
 - apache user hack (same user then clementine)
 
