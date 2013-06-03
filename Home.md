@@ -13,7 +13,6 @@ showing a query
 showing the random album pick function (displayed if no query is selected)
 ![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_r.png)
 
-DBUS controls shown on both screenshots needs two ugly hacks.
 
 
 **installation**
