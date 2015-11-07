@@ -6,12 +6,8 @@ clemStats is a web-based clementine database analyzer. It offers pre-defined [[s
 
 
 **screenshots**
+- maybe later
 
-showing a query
-![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_q.png)
-
-showing the random album pick function (displayed if no query is selected)
-![main interface](https://github.com/macfidelity/clemStats/raw/master/img/screenshots/latest_r.png)
 
 
 
